@@ -1077,5 +1077,27 @@
     "decision": "",
     "sourceName": "BBC Sport",
     "sourceUrl": "https://www.bbc.com/sport/boxing"
+  },
+  {
+    "status": "a-venir",
+    "date": "2026-12-04",
+    "boxerA": "Francesca Hennessy",
+    "boxerB": "Johanna Wonyou",
+    "category": "Poids coqs",
+    "titles": "Titre intérimaire WBC féminin des poids coqs",
+    "city": "Londres",
+    "venue": "",
+    "time": "",
+    "channel": "",
+    "aboutA": "",
+    "aboutB": "",
+    "analysis": "Le calendrier du WBC annonce Francesca Hennessy contre Johanna Wonyou le 4 décembre à Londres. L’affiche est présentée pour le titre intérimaire WBC féminin des poids coqs.\n\nLa page consultée ne donne pas de salle, d’horaire ni de chaîne de diffusion. Elle ne fournit pas non plus de bilan ou de parcours détaillé pour les deux boxeuses.\n\nL’enjeu annoncé est donc la ceinture intérimaire, sans autre élément publié ici sur la carte autour ou sur le déroulement attendu du combat.",
+    "prediction": "Les informations disponibles établissent l’enjeu et le lieu, mais ne décrivent ni le bilan des boxeuses, ni un statut de championne en titre, ni un précédent combat entre elles.\n\nEn l’absence de ces éléments dans la page, aucun vainqueur pressenti ne peut être nommé.",
+    "stakes": "Le titre intérimaire WBC féminin des poids coqs est en jeu.",
+    "winner": "",
+    "method": "",
+    "decision": "",
+    "sourceName": "World Boxing Council",
+    "sourceUrl": "https://wbcboxing.com/en/events/"
   }
 ]
