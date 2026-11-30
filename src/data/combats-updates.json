@@ -146,9 +146,9 @@
     "venue": "Principality Stadium",
     "time": "17:00",
     "channel": "Netflix",
-    "aboutA": "Tyson Fury a dominé la boxe britannique des poids lourds pendant plus d’une décennie et a détenu des titres mondiaux. Il n’a encore jamais affronté Anthony Joshua chez les professionnels.",
-    "aboutB": "Anthony Joshua a dominé la boxe britannique des poids lourds pendant plus d’une décennie et a détenu des titres mondiaux. Il n’a encore jamais affronté Tyson Fury chez les professionnels.",
-    "analysis": "Le Principality Stadium de Cardiff accueillera le combat le 11 décembre. La page de la salle indique un horaire de 17:00 et une diffusion en direct sur Netflix.\n\nL’affiche réunit deux poids lourds qui ont marqué la scène britannique pendant plus d’une décennie et détenu des titres mondiaux. Le face-à-face professionnel a longtemps manqué à leur rivalité.\n\nLa rencontre doit enfin concrétiser cette opposition, dans un stade annoncé comme pouvant accueillir jusqu’à 80 000 personnes. La page présente l’événement comme l’un des grands rendez-vous de l’année.",
+    "aboutA": "Tyson Fury a fait partie des poids lourds britanniques qui ont dominé la scène pendant plus d’une décennie et a détenu des titres mondiaux.",
+    "aboutB": "Anthony Joshua a fait partie des poids lourds britanniques qui ont dominé la scène pendant plus d’une décennie et a détenu des titres mondiaux.",
+    "analysis": "Le Principality Stadium de Cardiff accueillera le combat le 11 décembre. L’horaire indiqué par le stade est 17 h, et la diffusion est annoncée en direct sur Netflix.\n\nTyson Fury et Anthony Joshua ont dominé la boxe britannique des poids lourds pendant plus d’une décennie et ont tous deux détenu des titres mondiaux. Le stade souligne qu’ils ne se sont encore jamais affrontés en combat professionnel.\n\nLa rencontre doit conclure une rivalité longtemps restée sans duel officiel, au terme d’une soirée complète de boxe à Cardiff. Les pages consultées ne précisent pas les autres combats de la carte dans leur intégralité.",
     "prediction": "",
     "sourceUrl": "https://www.principalitystadium.wales/event/tyson-fury-v-anthony-joshua/"
   },
@@ -718,5 +718,18 @@
     "analysis": "Le calendrier programme Daord contre Phiri le 21 novembre 2026 à Liverpool, au BOXPARK.\n\nLe combat est annoncé sur douze rounds en poids mouche. La page ne donne pas de bilans ni d’éléments sur les parcours des deux boxeurs.\n\nLa diffusion est indiquée sur YouTube aux États-Unis et au Royaume-Uni. Aucun horaire n’est précisé.",
     "prediction": "",
     "sourceUrl": "https://www.canadianboxing.com/schedule.htm"
+  },
+  {
+    "date": "2026-12-04",
+    "boxerA": "Francesca Hennessy",
+    "boxerB": "Johanna Wonyou",
+    "venue": "Copper Box Arena",
+    "time": "",
+    "channel": "DAZN & DAZN Global",
+    "aboutA": "Francesca Hennessy doit affronter Johanna Wonyou pour le titre intérimaire WBC des poids coqs.",
+    "aboutB": "Johanna Wonyou doit affronter Francesca Hennessy pour le titre intérimaire WBC des poids coqs.",
+    "analysis": "Le combat est inscrit au programme du 4 décembre à Londres et figure comme un affrontement pour le titre intérimaire WBC des poids coqs.\n\nLa page du programme indique dix rounds et place cette rencontre en sous-carte d’Azim contre Valenzuela.\n\nLa soirée est annoncée à la Copper Box Arena, avec une diffusion sur DAZN et DAZN Global. Les pages consultées ne donnent pas d’autre élément sur les parcours des deux boxeuses.",
+    "prediction": "",
+    "sourceUrl": "https://wbcboxing.com/en/events/"
   }
 ]
