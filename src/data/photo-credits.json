@@ -1256,5 +1256,15 @@
     "aliases": [
       "Gallagher"
     ]
+  },
+  {
+    "name": "Aleksejevs",
+    "slug": "aleksejevs",
+    "path": "/img/boxers/aleksejevs.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "AMOPKA",
+    "pageUrl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/151987606",
+    "wikiTitle": "Aleksejevs",
+    "aliases": []
   }
 ]
