@@ -146,5 +146,19 @@
     "city": "Londres",
     "note": "Combat pour le titre intérimaire WBC féminin des poids coqs. La page ne précise ni salle, ni chaîne, ni heure.",
     "sourceUrl": "https://wbcboxing.com/en/events/"
+  },
+  {
+    "date": "2026-12-04",
+    "name": "Adam Azim vs Gabriel Valenzuela",
+    "city": "Londres",
+    "note": "Copper Box Arena. Diffusion annoncée sur DAZN et DAZN Global. Heure non précisée.",
+    "sourceUrl": "https://www.canadianboxing.com/schedule.htm"
+  },
+  {
+    "date": "2026-12-04",
+    "name": "McKenna vs Aleksejevs",
+    "city": "Riyad",
+    "note": "The Venue. Diffusion annoncée sur Paramount+ et Sky Sports+. Heure non précisée.",
+    "sourceUrl": "https://www.canadianboxing.com/schedule.htm"
   }
 ]
