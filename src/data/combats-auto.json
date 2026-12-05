@@ -1209,5 +1209,27 @@
     "decision": "",
     "sourceName": "Boxe Magazine",
     "sourceUrl": "https://boxemag.ouest-france.fr/"
+  },
+  {
+    "status": "a-venir",
+    "date": "2026-12-05",
+    "boxerA": "Stephanie Piñeiro Aquino",
+    "boxerB": "Litzy Adilene Vázquez Ochoa",
+    "category": "Super-légers",
+    "titles": "Titre vacant WBC des super-légers",
+    "city": "Bayamon",
+    "venue": "Coliseo Rubén Rodríguez",
+    "time": "",
+    "channel": "",
+    "aboutA": "",
+    "aboutB": "",
+    "analysis": "Le combat est programmé sur dix rounds en super-légers, avec le titre vacant du WBC en jeu. La pesée des deux boxeuses a été annoncée par le WBC le 4 décembre, sans résultat communiqué dans les pages consultées.\n\nLes sources donnent les noms de Stephanie Piñeiro Aquino et Litzy Adilene Vázquez Ochoa, mais ne précisent ni leurs bilans ni leurs parcours professionnels. Elles ne permettent donc pas de comparer leurs expériences ou leurs styles.\n\nPagan contre Ruiz, en poids légers, figure également au programme. Les pages disponibles ne fournissent pas de détails supplémentaires sur cette rencontre ni sur les autres combats de la soirée.",
+    "prediction": "",
+    "stakes": "Le titre vacant WBC des super-légers est en jeu sur dix rounds.",
+    "winner": "",
+    "method": "",
+    "decision": "",
+    "sourceName": "World Boxing Council",
+    "sourceUrl": "https://wbcboxing.com/en/news/"
   }
 ]
