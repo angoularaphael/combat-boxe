@@ -1266,5 +1266,27 @@
     "pageUrl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/151987606",
     "wikiTitle": "Aleksejevs",
     "aliases": []
+  },
+  {
+    "name": "Rocha",
+    "slug": "rocha",
+    "path": "/img/boxers/rocha.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Rifle rocha",
+    "pageUrl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/64449509",
+    "wikiTitle": "Rocha",
+    "aliases": []
+  },
+  {
+    "name": "Leonardo Mosquea",
+    "slug": "leonardo-mosquea",
+    "path": "/img/boxers/leonardo-mosquea.jpg",
+    "license": "CC0",
+    "artist": "Webthierry",
+    "pageUrl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/204151429",
+    "wikiTitle": "Leonardo Mosquea",
+    "aliases": [
+      "Mosquea"
+    ]
   }
 ]

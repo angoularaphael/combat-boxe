@@ -160,5 +160,19 @@
     "city": "Riyad",
     "note": "The Venue. Diffusion annoncée sur Paramount+ et Sky Sports+. Heure non précisée.",
     "sourceUrl": "https://www.canadianboxing.com/schedule.htm"
+  },
+  {
+    "date": "2026-12-05",
+    "name": "Walker vs Rocha",
+    "city": "Walsall",
+    "note": "University of Wolverhampton ; diffusion DAZN. Heure non précisée.",
+    "sourceUrl": "https://www.canadianboxing.com/schedule.htm"
+  },
+  {
+    "date": "2026-12-05",
+    "name": "Leonardo Mosquea vs Marco Calic",
+    "city": "Décines, France",
+    "note": "Horaire annoncé à 14:00 ; salle et chaîne non précisées.",
+    "sourceUrl": "https://boxemag.ouest-france.fr/"
   }
 ]
