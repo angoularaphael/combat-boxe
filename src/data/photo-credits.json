@@ -1297,5 +1297,15 @@
     "artist": "matchroomboxing.com",
     "pageUrl": "https://www.matchroomboxing.com/fighters/ortiz/",
     "aliases": []
+  },
+  {
+    "name": "Mendoza",
+    "slug": "mendoza",
+    "path": "/img/boxers/mendoza.jpg",
+    "license": "Public domain",
+    "artist": "Samuel William Fores (floruit 1841)",
+    "pageUrl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/6369982",
+    "wikiTitle": "Mendoza",
+    "aliases": []
   }
 ]
