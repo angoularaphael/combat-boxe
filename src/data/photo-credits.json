@@ -1288,5 +1288,14 @@
     "aliases": [
       "Mosquea"
     ]
+  },
+  {
+    "name": "Ortiz",
+    "slug": "ortiz",
+    "path": "/img/boxers/ortiz.jpg",
+    "license": "editorial",
+    "artist": "matchroomboxing.com",
+    "pageUrl": "https://www.matchroomboxing.com/fighters/ortiz/",
+    "aliases": []
   }
 ]
