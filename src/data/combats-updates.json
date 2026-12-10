@@ -144,11 +144,11 @@
     "boxerA": "Tyson Fury",
     "boxerB": "Anthony Joshua",
     "venue": "Principality Stadium",
-    "time": "17:00",
+    "time": "Le combat est prévu dans les premières heures de la matinée, après une soirée complète de boxe.",
     "channel": "Netflix",
-    "aboutA": "La page du Principality Stadium présente l’affiche comme la rencontre de deux figures majeures de la boxe poids lourds britannique, qui ont détenu des titres mondiaux.",
-    "aboutB": "Fury et Joshua ont dominé la boxe poids lourds britannique pendant plus d’une décennie et n’avaient encore jamais disputé de combat professionnel l’un contre l’autre, selon le Principality Stadium.",
-    "analysis": "Le Principality Stadium de Cardiff accueillera le combat le 11 décembre. L’horaire indiqué par la salle est 17:00.\n\nLa rencontre est présentée comme l’aboutissement d’une rivalité longtemps attendue : les deux hommes ont détenu des titres mondiaux et n’ont jamais combattu professionnellement l’un contre l’autre.\n\nNetflix diffusera l’événement en direct. Le stade précise que le combat est programmé aux premières heures de la matinée après une soirée complète de boxe à Cardiff.",
+    "aboutA": "La page du stade indique que Fury a détenu des titres mondiaux et qu’il n’a encore jamais affronté Joshua chez les professionnels.",
+    "aboutB": "La page du stade indique que Joshua a détenu des titres mondiaux et qu’il n’a encore jamais affronté Fury chez les professionnels.",
+    "analysis": "Fury et Joshua ont dominé la boxe britannique des poids lourds pendant plus d’une décennie sans se rencontrer professionnellement. La conférence de presse de la semaine a été décrite comme chaotique par la BBC, tandis que Joshua a déclaré respecter Fury sans imaginer qu’ils deviennent amis.",
     "prediction": "",
     "sourceUrl": "https://www.principalitystadium.wales/event/tyson-fury-v-anthony-joshua/"
   },
@@ -768,6 +768,19 @@
     "aboutA": "",
     "aboutB": "",
     "analysis": "Le programme annonce McKenna contre Aleksejevs à Riyad le 4 décembre. Le combat est présenté sur douze rounds pour le championnat du monde IBF des poids moyens. L’heure et les éléments de parcours des deux boxeurs ne sont pas indiqués.",
+    "prediction": "",
+    "sourceUrl": "https://www.canadianboxing.com/schedule.htm"
+  },
+  {
+    "date": "2026-12-10",
+    "boxerA": "Tshikeva",
+    "boxerB": "Huni",
+    "venue": "Vale Sports Arena",
+    "time": "",
+    "channel": "DAZN & DAZN Global",
+    "aboutA": "",
+    "aboutB": "",
+    "analysis": "Le programme du 10 décembre annonce Tshikeva contre Huni pour le championnat vacant CBC Commonwealth des poids lourds, sur douze rounds. La soirée est prévue à la Vale Sports Arena de Cardiff.",
     "prediction": "",
     "sourceUrl": "https://www.canadianboxing.com/schedule.htm"
   }
