@@ -144,13 +144,13 @@
     "boxerA": "Tyson Fury",
     "boxerB": "Anthony Joshua",
     "venue": "Principality Stadium",
-    "time": "Le combat est prévu dans les premières heures de la matinée, après une soirée complète de boxe.",
+    "time": "17:00",
     "channel": "Netflix",
-    "aboutA": "La page du stade indique que Fury a détenu des titres mondiaux et qu’il n’a encore jamais affronté Joshua chez les professionnels.",
-    "aboutB": "La page du stade indique que Joshua a détenu des titres mondiaux et qu’il n’a encore jamais affronté Fury chez les professionnels.",
-    "analysis": "Fury et Joshua ont dominé la boxe britannique des poids lourds pendant plus d’une décennie sans se rencontrer professionnellement. La conférence de presse de la semaine a été décrite comme chaotique par la BBC, tandis que Joshua a déclaré respecter Fury sans imaginer qu’ils deviennent amis.",
+    "aboutA": "La BBC rapporte que Fury a refusé de serrer la main de Joshua à la pesée. Le Principality Stadium indique que Fury et Joshua ont dominé la boxe britannique des poids lourds pendant plus d’une décennie et détenu des titres mondiaux.",
+    "aboutB": "La BBC rapporte que Joshua s’est vu refuser une poignée de main par Fury à la pesée. Le Principality Stadium indique que les deux hommes ne s’étaient encore jamais affrontés chez les professionnels.",
+    "analysis": "Le combat est programmé au Principality Stadium de Cardiff le 11 décembre, avec un début d’événement annoncé à 17 heures et une diffusion sur Netflix. Le stade précise que le duel principal doit se tenir dans les premières heures de la nuit, après une soirée complète de boxe.\n\nLa présentation du stade situe cette rencontre comme l’aboutissement d’une rivalité entre deux poids lourds britanniques qui ont détenu des titres mondiaux sans s’être rencontrés professionnellement. Le titre WBA Super mondial des poids lourds est annoncé vacant dans le programme de CanadianBoxing.com.\n\nLa pesée a ajouté une scène de tension : la BBC rapporte que Fury a refusé de serrer la main de Joshua. Les pages disponibles ne fournissent pas de bilans détaillés ni d’éléments de parcours permettant de comparer sportivement les deux boxeurs.",
     "prediction": "",
-    "sourceUrl": "https://www.principalitystadium.wales/event/tyson-fury-v-anthony-joshua/"
+    "sourceUrl": "https://www.bbc.com/sport/boxing"
   },
   {
     "date": "2026-10-10",
