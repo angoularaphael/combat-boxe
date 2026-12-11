@@ -143,14 +143,14 @@
     "date": "2026-12-11",
     "boxerA": "Tyson Fury",
     "boxerB": "Anthony Joshua",
-    "venue": "Principality Stadium",
-    "time": "17:00",
+    "venue": "Principality Stadium, Cardiff",
+    "time": "17:00, horaire indiqué pour l’événement",
     "channel": "Netflix",
-    "aboutA": "La BBC rapporte que Fury a refusé de serrer la main de Joshua à la pesée. Le Principality Stadium indique que Fury et Joshua ont dominé la boxe britannique des poids lourds pendant plus d’une décennie et détenu des titres mondiaux.",
-    "aboutB": "La BBC rapporte que Joshua s’est vu refuser une poignée de main par Fury à la pesée. Le Principality Stadium indique que les deux hommes ne s’étaient encore jamais affrontés chez les professionnels.",
-    "analysis": "Le combat est programmé au Principality Stadium de Cardiff le 11 décembre, avec un début d’événement annoncé à 17 heures et une diffusion sur Netflix. Le stade précise que le duel principal doit se tenir dans les premières heures de la nuit, après une soirée complète de boxe.\n\nLa présentation du stade situe cette rencontre comme l’aboutissement d’une rivalité entre deux poids lourds britanniques qui ont détenu des titres mondiaux sans s’être rencontrés professionnellement. Le titre WBA Super mondial des poids lourds est annoncé vacant dans le programme de CanadianBoxing.com.\n\nLa pesée a ajouté une scène de tension : la BBC rapporte que Fury a refusé de serrer la main de Joshua. Les pages disponibles ne fournissent pas de bilans détaillés ni d’éléments de parcours permettant de comparer sportivement les deux boxeurs.",
+    "aboutA": "Le site du Principality Stadium indique que Fury et Joshua ont dominé la boxe britannique des poids lourds pendant plus d’une décennie et détenu des titres mondiaux.",
+    "aboutB": "Le site du Principality Stadium indique que Fury et Joshua ont dominé la boxe britannique des poids lourds pendant plus d’une décennie et détenu des titres mondiaux.",
+    "analysis": "Le Principality Stadium annonce le combat à Cardiff le 11 décembre. Les deux hommes ne se sont encore jamais affrontés en professionnel, malgré une rivalité qui a longtemps alimenté l’attente autour de la boxe britannique des poids lourds.\n\nLa rencontre est programmée au Principality Stadium et diffusée en direct sur Netflix. Le stade indique que le combat principal est prévu aux premières heures, après une soirée complète de boxe.\n\nLa carte comprend notamment Deontay Wilder contre Martin Bakole, annoncé en dix rounds chez les poids lourds. Les pages consultées ne fournissent pas d’éléments suffisants pour établir un pronostic étayé.",
     "prediction": "",
-    "sourceUrl": "https://www.bbc.com/sport/boxing"
+    "sourceUrl": "https://www.principalitystadium.wales/event/tyson-fury-v-anthony-joshua/"
   },
   {
     "date": "2026-10-10",
@@ -781,6 +781,19 @@
     "aboutA": "Le calendrier ne fournit pas de bilan ni d’élément de parcours pour Tshikeva.",
     "aboutB": "Le calendrier ne fournit pas de bilan ni d’élément de parcours pour Huni.",
     "analysis": "Tshikeva et Huni s’affrontent pour le titre vacant CBC des poids lourds. Le combat est annoncé sur douze rounds à la Vale Sports Arena de Cardiff.\n\nLe programme comprend aussi Pauls contre Gilley en super-moyens et Ibekwe contre Schwarz chez les lourds. La source annonce DAZN et DAZN Global pour la soirée, sans préciser l’heure du combat.\n\nAucun bilan, style ou résultat précédent n’est renseigné pour les deux protagonistes. Les informations disponibles ne permettent pas de tirer un avantage sportif en faveur de l’un ou de l’autre.",
+    "prediction": "",
+    "sourceUrl": "https://www.canadianboxing.com/schedule.htm"
+  },
+  {
+    "date": "2026-12-11",
+    "boxerA": "Deontay Wilder",
+    "boxerB": "Martin Bakole",
+    "venue": "Principality Stadium, Cardiff",
+    "time": "17:00, horaire indiqué pour l’événement",
+    "channel": "Netflix",
+    "aboutA": "",
+    "aboutB": "",
+    "analysis": "Wilder contre Bakole figure sur la sous-carte de la soirée organisée au Principality Stadium de Cardiff le 11 décembre. CanadianBoxing présente l’affrontement en dix rounds chez les poids lourds.\n\nLe programme consulté ne donne pas de bilans ni de détails de parcours pour les deux boxeurs. Il ne permet donc pas de comparer leurs formes récentes ou leurs styles.\n\nLe combat s’inscrit dans une carte qui comprend également Fury contre Joshua et plusieurs autres affrontements. Le Principality Stadium indique Netflix comme diffuseur de l’événement.",
     "prediction": "",
     "sourceUrl": "https://www.canadianboxing.com/schedule.htm"
   }

@@ -1307,5 +1307,16 @@
     "pageUrl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/6369982",
     "wikiTitle": "Mendoza",
     "aliases": []
+  },
+  {
+    "name": "Callum Smith",
+    "slug": "callum-smith",
+    "path": "/img/boxers/callum-smith.jpg",
+    "license": "editorial",
+    "artist": "matchroomboxing.com",
+    "pageUrl": "https://www.matchroomboxing.com/fighters/callum-smith/",
+    "aliases": [
+      "Smith"
+    ]
   }
 ]
