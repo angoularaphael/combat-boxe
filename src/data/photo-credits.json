@@ -1318,5 +1318,17 @@
     "aliases": [
       "Smith"
     ]
+  },
+  {
+    "name": "Erislandy Lara",
+    "slug": "erislandy-lara",
+    "path": "/img/boxers/erislandy-lara.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Larry Burton on Picasa Web Albums",
+    "pageUrl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/12137209",
+    "wikiTitle": "Erislandy Lara",
+    "aliases": [
+      "Lara"
+    ]
   }
 ]
