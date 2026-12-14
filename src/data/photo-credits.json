@@ -1330,5 +1330,16 @@
     "aliases": [
       "Lara"
     ]
+  },
+  {
+    "name": "Moses Itauma",
+    "slug": "moses-itauma",
+    "path": "/img/boxers/moses-itauma.jpg",
+    "license": "editorial",
+    "artist": "queensberry.co.uk",
+    "pageUrl": "https://queensberry.co.uk/pages/moses-itauma",
+    "aliases": [
+      "Itauma"
+    ]
   }
 ]

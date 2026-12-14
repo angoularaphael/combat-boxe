@@ -1341,5 +1341,27 @@
     "decision": "",
     "sourceName": "CanadianBoxing",
     "sourceUrl": "https://www.canadianboxing.com/schedule.htm"
+  },
+  {
+    "status": "a-venir",
+    "date": "2027-02-06",
+    "boxerA": "Moses Itauma",
+    "boxerB": "Arslanbek Makhmudov",
+    "category": "Poids lourds",
+    "titles": "",
+    "city": "Londres",
+    "venue": "The O2 arena",
+    "time": "18:30",
+    "channel": "DAZN",
+    "aboutA": "La BBC indique que Moses Itauma, poids lourd britannique, cherchera à rebondir après une défaite lors de son dernier combat.",
+    "aboutB": "Arslanbek Makhmudov est annoncé comme l’adversaire d’Itauma. Les pages consultées ne donnent pas davantage d’éléments sur son bilan ou son parcours.",
+    "analysis": "Moses Itauma doit retrouver le ring face à Arslanbek Makhmudov le 6 février 2027 à Londres. La page de l’O2 confirme la date, la salle et l’affiche.\n\nQueensberry présente Itauma comme la tête d’affiche de sa soirée « Magnificent 7 », diffusée en direct sur DAZN. L’O2 indique un début d’événement à 18 h 30.\n\nLa BBC signale qu’Itauma cherchera à rebondir après une défaite lors de son dernier combat. Les pages disponibles ne détaillent ni le bilan de Makhmudov ni assez d’éléments pour établir une comparaison sportive.",
+    "prediction": "",
+    "stakes": "Moses Itauma revient en tête d’affiche d’une soirée annoncée par Queensberry sous le nom « Magnificent 7 ».",
+    "winner": "",
+    "method": "",
+    "decision": "",
+    "sourceName": "Queensberry Promotions",
+    "sourceUrl": "https://queensberry.co.uk/blogs/queensberry-promotions-blog"
   }
 ]

@@ -188,5 +188,12 @@
     "city": "Cardiff",
     "note": "Principality Stadium ; événement indiqué à 17:00 ; diffusion en direct sur Netflix. Le combat principal est programmé aux premières heures, après une soirée complète de boxe.",
     "sourceUrl": "https://www.principalitystadium.wales/event/tyson-fury-v-anthony-joshua/"
+  },
+  {
+    "date": "2027-02-06",
+    "name": "Magnificent 7",
+    "city": "Londres",
+    "note": "The O2 arena ; début de l’événement à 18 h 30 ; retransmission en direct sur DAZN.",
+    "sourceUrl": "https://queensberry.co.uk/blogs/queensberry-promotions-blog"
   }
 ]
