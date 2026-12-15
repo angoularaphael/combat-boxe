@@ -195,5 +195,19 @@
     "city": "Londres",
     "note": "The O2 arena ; début de l’événement à 18 h 30 ; retransmission en direct sur DAZN.",
     "sourceUrl": "https://queensberry.co.uk/blogs/queensberry-promotions-blog"
+  },
+  {
+    "date": "2026-12-19",
+    "name": "Haney vs Paro",
+    "city": "San Francisco",
+    "note": "Chase Center ; DAZN PPV. Heure non précisée dans la page consultée.",
+    "sourceUrl": "https://www.canadianboxing.com/schedule.htm"
+  },
+  {
+    "date": "2026-12-19",
+    "name": "Cacace vs Ball",
+    "city": "Belfast",
+    "note": "The SSE Arena ; DAZN et DAZN Global. Heure non précisée dans la page consultée.",
+    "sourceUrl": "https://www.canadianboxing.com/schedule.htm"
   }
 ]

@@ -1341,5 +1341,17 @@
     "aliases": [
       "Itauma"
     ]
+  },
+  {
+    "name": "Devin Haney",
+    "slug": "devin-haney",
+    "path": "/img/boxers/devin-haney.jpg",
+    "license": "CC BY 3.0",
+    "artist": "MILLION DOLLAZ WORTH OF GAME",
+    "pageUrl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/202332385",
+    "wikiTitle": "Devin Haney",
+    "aliases": [
+      "Haney"
+    ]
   }
 ]
