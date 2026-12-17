@@ -1353,5 +1353,28 @@
     "aliases": [
       "Haney"
     ]
+  },
+  {
+    "name": "Imane Khelif",
+    "slug": "imane-khelif",
+    "path": "/img/boxers/imane-khelif.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Chabe01",
+    "pageUrl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/151065825",
+    "wikiTitle": "Imane Khelif",
+    "aliases": [
+      "Khelif"
+    ]
+  },
+  {
+    "name": "Oshae Jones",
+    "slug": "oshae-jones",
+    "path": "/img/boxers/oshae-jones.jpg",
+    "license": "editorial",
+    "artist": "mostvaluablepromotions.com",
+    "pageUrl": "https://www.mostvaluablepromotions.com/athlete/oshae-jones/",
+    "aliases": [
+      "Jones"
+    ]
   }
 ]
