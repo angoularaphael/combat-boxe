@@ -1386,5 +1386,16 @@
     "pageUrl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/11444534",
     "wikiTitle": "Walker",
     "aliases": []
+  },
+  {
+    "name": "Alistair Overeem",
+    "slug": "alistair-overeem",
+    "path": "/img/boxers/alistair-overeem.jpg",
+    "license": "editorial",
+    "artist": "mostvaluablepromotions.com",
+    "pageUrl": "https://www.mostvaluablepromotions.com/athlete/alistair-overeem/",
+    "aliases": [
+      "Overeem"
+    ]
   }
 ]
