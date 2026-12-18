@@ -1376,5 +1376,15 @@
     "aliases": [
       "Jones"
     ]
+  },
+  {
+    "name": "Walker",
+    "slug": "walker",
+    "path": "/img/boxers/walker.jpg",
+    "license": "Public domain",
+    "artist": "White House photo by Paul Morse",
+    "pageUrl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/11444534",
+    "wikiTitle": "Walker",
+    "aliases": []
   }
 ]
