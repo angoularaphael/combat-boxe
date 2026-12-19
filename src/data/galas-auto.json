@@ -223,5 +223,12 @@
     "city": "Burbank",
     "note": "Combat annoncé au Burbank Marriott, sur dix rounds en super-légers. Diffusion Bash TV ; heure non indiquée.",
     "sourceUrl": "https://www.canadianboxing.com/schedule.htm"
+  },
+  {
+    "date": "2026-12-20",
+    "name": "Miller vs Yoka",
+    "city": "Accra",
+    "note": "Programme de 12 rounds poids lourds, diffusé sur DAZN et DAZN Global. La page du programme indique The Grand Arena, tandis que la page de Matchroom donne un autre lieu ; salle non renseignée ici.",
+    "sourceUrl": "https://www.canadianboxing.com/schedule.htm"
   }
 ]
