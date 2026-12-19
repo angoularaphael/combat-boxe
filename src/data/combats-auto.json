@@ -1473,5 +1473,27 @@
     "decision": "",
     "sourceName": "WBC",
     "sourceUrl": "https://wbcboxing.com/en/news/"
+  },
+  {
+    "status": "a-venir",
+    "date": "2026-12-19",
+    "boxerA": "Norman Jr",
+    "boxerB": "Ramos",
+    "category": "Welters",
+    "titles": "",
+    "city": "San Francisco",
+    "venue": "Chase Center",
+    "time": "",
+    "channel": "DAZN PPV",
+    "aboutA": "",
+    "aboutB": "",
+    "analysis": "Le programme de la soirée Haney-Paro annonce Norman Jr contre Ramos sur dix rounds chez les welters.\n\nLa rencontre est inscrite sur la carte de San Francisco, au Chase Center, et figure dans la programmation DAZN PPV.\n\nLes pages consultées ne donnent pas de bilans, de parcours récents ni d’autres éléments permettant de comparer les deux boxeurs.",
+    "prediction": "",
+    "stakes": "Une confrontation welter en dix rounds complète la carte de San Francisco.",
+    "winner": "",
+    "method": "",
+    "decision": "",
+    "sourceName": "CanadianBoxing.com",
+    "sourceUrl": "https://www.canadianboxing.com/schedule.htm"
   }
 ]
