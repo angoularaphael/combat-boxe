@@ -1397,5 +1397,38 @@
     "aliases": [
       "Overeem"
     ]
+  },
+  {
+    "name": "Ramos",
+    "slug": "ramos",
+    "path": "/img/boxers/ramos.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Yuryi Abramochkin / Юрий Абрамочкин",
+    "pageUrl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/16487002",
+    "wikiTitle": "Ramos",
+    "aliases": []
+  },
+  {
+    "name": "Tony Yoka",
+    "slug": "tony-yoka",
+    "path": "/img/boxers/tony-yoka.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Cristiana Giustino",
+    "pageUrl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/50929415",
+    "wikiTitle": "Tony Yoka",
+    "aliases": [
+      "Yoka"
+    ]
+  },
+  {
+    "name": "Jarrell Miller",
+    "slug": "jarrell-miller",
+    "path": "/img/boxers/jarrell-miller.jpg",
+    "license": "editorial",
+    "artist": "matchroomboxing.com",
+    "pageUrl": "https://www.matchroomboxing.com/fighters/jarrell-miller/",
+    "aliases": [
+      "Miller"
+    ]
   }
 ]
