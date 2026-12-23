@@ -477,11 +477,11 @@
     "boxerA": "Jake Paul",
     "boxerB": "Cédric Doumbé",
     "venue": "Coca-Cola Arena",
-    "time": "19:00 GMT",
-    "channel": "Prime Video ou DAZN",
+    "time": "19 h GMT",
+    "channel": "DAZN et Prime Video",
     "aboutA": "Jake Paul revient sur le ring la veille de Noël, selon Most Valuable Promotions.",
     "aboutB": "Cédric Doumbé est présenté par la BBC comme une star du MMA et décrit par Boxe Punch comme un ancien kickboxeur. Les pages consultées ne donnent pas de bilan de boxe anglaise.",
-    "analysis": "Le combat est annoncé pour huit rounds chez les lourds-légers. Most Valuable Promotions donne le 24 décembre, à la Coca-Cola Arena de Dubaï, avec une diffusion sur Prime Video ou DAZN.",
+    "analysis": "Le combat est annoncé en huit rounds chez les lourds-légers. Il doit occuper la tête d’affiche de l’événement du 24 décembre à Dubai.\n\nLa soirée est diffusée sur DAZN et Prime Video. Les pages consultées ne donnent pas ici d’éléments de parcours ou de bilan permettant de développer une comparaison sportive.\n\nLe programme comprend également Cameron-Mayer, Overeem-Zimmerman, Valle-Sibrian et Nicolson-Benloucif Berche.",
     "prediction": "",
     "sourceUrl": "https://www.mostvaluablepromotions.com/"
   },
@@ -646,13 +646,13 @@
     "boxerA": "Chantelle Cameron",
     "boxerB": "Mikaela Mayer",
     "venue": "Coca-Cola Arena",
-    "time": "19:00",
-    "channel": "DAZN PPV; DAZN PPV UK",
-    "aboutA": "L’annonce de Most Valuable Promotions présente Cameron dans une revanche pour les titres mondiaux unifiés des super-welters. Aucun bilan ou détail de parcours n’est fourni dans la page consultée.",
-    "aboutB": "L’annonce de Most Valuable Promotions présente Mayer dans une revanche pour les titres mondiaux unifiés des super-welters. Aucun bilan ou détail de parcours n’est fourni dans la page consultée.",
-    "analysis": "MVP annonce que Chantelle Cameron laisse vacant son titre WBC et que sa revanche contre Mikaela Mayer se disputera sur des rounds de trois minutes. Le calendrier consulté programme le combat sur dix rounds en super-welters, dans la soirée de Jake Paul contre Cédric Doumbé à Dubai.\n\nLes pages disponibles ne donnent pas le résultat du premier affrontement ni de détails permettant de comparer les parcours récents des deux boxeuses.",
-    "prediction": "",
-    "sourceUrl": "https://www.mostvaluablepromotions.com/"
+    "time": "19 h GMT",
+    "channel": "DAZN et Prime Video",
+    "aboutA": "Bilan indiqué par The Ring : 23 victoires et une défaite. Classée deuxième dans le classement féminin livre pour livre de The Ring.",
+    "aboutB": "Les pages consultées la donnent au programme d’un combat de dix rounds pour plusieurs titres mondiaux des super-welters, sans fournir son bilan.",
+    "analysis": "Combat de dix rounds en super-welters. The Ring annonce les titres Ring, WBA, WBO et WBC de la catégorie en jeu.\n\nL’affrontement s’inscrit dans la soirée de Jake Paul contre Cédric Doumbé à Dubai. Les pages consultées ne détaillent pas les styles des deux boxeuses.\n\nLe bilan de Cameron et son classement sont les seuls repères de parcours explicites dans les informations disponibles.",
+    "prediction": "Les éléments disponibles ne permettent pas de comparer les styles ou les bilans des deux boxeuses.\n\nSur la base du bilan 23-1 et du classement de The Ring, Chantelle Cameron est le choix pressenti.",
+    "sourceUrl": "https://www.ringtv.com/"
   },
   {
     "date": "2026-11-18",
@@ -874,5 +874,44 @@
     "analysis": "Le programme de CanadianBoxing inscrit Miller contre Yoka sur douze rounds chez les poids lourds, à Accra, avec une diffusion sur DAZN et DAZN Global.\n\nLa page Matchroom situe la soirée au StateHouse Forecourt, en face du Conference Centre. Elle ne donne pas d’horaire de combat.\n\nLe programme cite aussi Allotey contre Edwards sur douze rounds en super-mouches et Takyi contre Bellotti sur dix rounds chez les légers.",
     "prediction": "",
     "sourceUrl": "https://www.canadianboxing.com/schedule.htm"
+  },
+  {
+    "date": "2026-12-24",
+    "boxerA": "Alistair Overeem",
+    "boxerB": "Errol Zimmerman",
+    "venue": "Coca-Cola Arena",
+    "time": "19 h GMT",
+    "channel": "DAZN PPV",
+    "aboutA": "",
+    "aboutB": "",
+    "analysis": "Le programme du 24 décembre à Dubai comprend Overeem contre Zimmerman en six rounds chez les poids lourds.\n\nLe combat est inscrit sur la même carte que Paul-Doumbé. Les informations consultées ne donnent pas de bilan ni de détails de parcours pour les deux boxeurs.\n\nAucun élément ne permet de développer une comparaison sportive ou de formuler un pronostic documenté.",
+    "prediction": "",
+    "sourceUrl": "https://www.canadianboxing.com/schedule.htm"
+  },
+  {
+    "date": "2026-12-24",
+    "boxerA": "Yokasta Valle",
+    "boxerB": "Brook Sibrian",
+    "venue": "Coca-Cola Arena",
+    "time": "19 h GMT",
+    "channel": "DAZN PPV",
+    "aboutA": "Le programme du WBC présente Yokasta Valle comme championne du monde WBC des poids minimums.",
+    "aboutB": "",
+    "analysis": "Valle contre Sibrian est annoncé sur dix rounds chez les poids minimums. Le WBC présente la rencontre comme une défense du titre mondial de Valle.\n\nLe combat figure sur la carte de Paul-Doumbé à Dubai, le 24 décembre.\n\nLes pages consultées ne donnent pas de bilan ni de détails de parcours pour Sibrian, et ne permettent pas de comparer les styles.",
+    "prediction": "",
+    "sourceUrl": "https://wbcboxing.com/en/news/"
+  },
+  {
+    "date": "2026-12-24",
+    "boxerA": "Skye Nicolson",
+    "boxerB": "Narymane Beenloucif Berche",
+    "venue": "Coca-Cola Arena",
+    "time": "19 h GMT",
+    "channel": "DAZN PPV",
+    "aboutA": "Le WBC la présente comme championne du monde des super-coqs.",
+    "aboutB": "",
+    "analysis": "Nicolson doit défendre son titre mondial WBC des super-coqs contre Narymane Beenloucif Berche sur dix rounds.\n\nLa rencontre est annoncée sur la carte du 24 décembre à Dubai, en soutien de Paul-Doumbé.\n\nLes informations consultées ne fournissent pas de bilan ni de détails de parcours pour Berche, et ne suffisent pas à une comparaison des styles.",
+    "prediction": "",
+    "sourceUrl": "https://wbcboxing.com/en/news/"
   }
 ]
