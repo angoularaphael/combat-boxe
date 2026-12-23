@@ -1441,5 +1441,134 @@
     "aliases": [
       "Sibrian"
     ]
+  },
+  {
+    "name": "Eddie Hearn",
+    "slug": "eddie-hearn",
+    "path": "/img/boxers/eddie-hearn.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "JazzyJoeyD",
+    "pageUrl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/156153366",
+    "wikiTitle": "Eddie Hearn",
+    "aliases": []
+  },
+  {
+    "name": "Jesus Ramos Jr.",
+    "slug": "jesus-ramos-jr",
+    "path": "/img/boxers/jesus-ramos-jr.jpg",
+    "license": "editorial",
+    "artist": "boxingcenter.fr",
+    "pageUrl": "https://boxingcenter.fr/",
+    "aliases": []
+  },
+  {
+    "name": "Norman Jr",
+    "slug": "norman-jr",
+    "path": "/img/boxers/norman-jr.jpg",
+    "license": "editorial",
+    "artist": "boxingcenter.fr",
+    "pageUrl": "https://boxingcenter.fr/",
+    "aliases": []
+  },
+  {
+    "name": "Une",
+    "slug": "une",
+    "path": "/img/boxers/une.jpg",
+    "license": "editorial",
+    "artist": "boxingcenter.fr",
+    "pageUrl": "https://boxingcenter.fr/",
+    "aliases": []
+  },
+  {
+    "name": "Michal Cie",
+    "slug": "michal-cie",
+    "path": "/img/boxers/michal-cie.jpg",
+    "license": "editorial",
+    "artist": "boxingcenter.fr",
+    "pageUrl": "https://boxingcenter.fr/",
+    "aliases": []
+  },
+  {
+    "name": "Nikita Zon",
+    "slug": "nikita-zon",
+    "path": "/img/boxers/nikita-zon.jpg",
+    "license": "editorial",
+    "artist": "boxingcenter.fr",
+    "pageUrl": "https://boxingcenter.fr/",
+    "aliases": []
+  },
+  {
+    "name": "Jesus Ramos Jr",
+    "slug": "jesus-ramos-jr",
+    "path": "/img/boxers/jesus-ramos-jr.jpg",
+    "license": "editorial",
+    "artist": "boxingcenter.fr",
+    "pageUrl": "https://boxingcenter.fr/",
+    "aliases": []
+  },
+  {
+    "name": "Price",
+    "slug": "price",
+    "path": "/img/boxers/price.jpg",
+    "license": "editorial",
+    "artist": "boxe-toulouse.com",
+    "pageUrl": "https://boxe-toulouse.com/",
+    "aliases": []
+  },
+  {
+    "name": "MVP",
+    "slug": "mvp",
+    "path": "/img/boxers/mvp.jpg",
+    "license": "editorial",
+    "artist": "boxingcenter.fr",
+    "pageUrl": "https://boxingcenter.fr/",
+    "aliases": []
+  },
+  {
+    "name": "Albina Moldazhanova",
+    "slug": "albina-moldazhanova",
+    "path": "/img/boxers/albina-moldazhanova.jpg",
+    "license": "editorial",
+    "artist": "mostvaluablepromotions.com",
+    "pageUrl": "https://www.mostvaluablepromotions.com/athlete/albina-moldazhanova/",
+    "aliases": [
+      "Moldazhanova"
+    ]
+  },
+  {
+    "name": "Deux",
+    "slug": "deux",
+    "path": "/img/boxers/deux.jpg",
+    "license": "editorial",
+    "artist": "boxingcenter.fr",
+    "pageUrl": "https://boxingcenter.fr/",
+    "aliases": []
+  },
+  {
+    "name": "Les",
+    "slug": "les",
+    "path": "/img/boxers/les.jpg",
+    "license": "editorial",
+    "artist": "boxingcenter.fr",
+    "pageUrl": "https://boxingcenter.fr/",
+    "aliases": []
+  },
+  {
+    "name": "TAF",
+    "slug": "taf",
+    "path": "/img/boxers/taf.jpg",
+    "license": "editorial",
+    "artist": "boxingcenter.fr",
+    "pageUrl": "https://boxingcenter.fr/",
+    "aliases": []
+  },
+  {
+    "name": "Valentin Guth",
+    "slug": "valentin-guth",
+    "path": "/img/boxers/valentin-guth.jpg",
+    "license": "editorial",
+    "artist": "boxingcenter.fr",
+    "pageUrl": "https://boxingcenter.fr/",
+    "aliases": []
   }
 ]

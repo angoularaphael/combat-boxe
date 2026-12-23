@@ -479,11 +479,27 @@
     "venue": "Coca-Cola Arena",
     "time": "19 h GMT",
     "channel": "DAZN et Prime Video",
-    "aboutA": "Jake Paul revient sur le ring la veille de Noël, selon Most Valuable Promotions.",
-    "aboutB": "Cédric Doumbé est présenté par la BBC comme une star du MMA et décrit par Boxe Punch comme un ancien kickboxeur. Les pages consultées ne donnent pas de bilan de boxe anglaise.",
-    "analysis": "Le combat est annoncé en huit rounds chez les lourds-légers. Il doit occuper la tête d’affiche de l’événement du 24 décembre à Dubai.\n\nLa soirée est diffusée sur DAZN et Prime Video. Les pages consultées ne donnent pas ici d’éléments de parcours ou de bilan permettant de développer une comparaison sportive.\n\nLe programme comprend également Cameron-Mayer, Overeem-Zimmerman, Valle-Sibrian et Nicolson-Benloucif Berche.",
+    "aboutA": "La BBC rapporte que Jake Paul s’est cassé la mâchoire lors de son combat contre Anthony Joshua. Most Valuable Promotions annonce son combat contre Cédric Doumbé le 24 décembre.",
+    "aboutB": "Cédric Doumbé est annoncé comme l’adversaire de Jake Paul. Les pages consultées ne donnent pas d’informations supplémentaires sur son bilan ou son parcours.",
+    "analysis": "L’affiche est programmée sur huit rounds dans la catégorie des poids lourds-légers à la Coca-Cola Arena de Dubaï. La BBC rapporte que Paul s’est cassé la mâchoire lors de son combat contre Anthony Joshua, sans préciser son état médical actuel.",
     "prediction": "",
-    "sourceUrl": "https://www.mostvaluablepromotions.com/"
+    "sourceUrl": "https://www.mostvaluablepromotions.com/",
+    "clips": [
+      {
+        "kind": "video",
+        "title": "Jake Paul contre Cédric Doumbé : page officielle de l’événement",
+        "text": "Most Valuable Promotions confirme la date, la salle et les diffuseurs du combat.",
+        "url": "https://www.mostvaluablepromotions.com/",
+        "sourceName": "Most Valuable Promotions"
+      },
+      {
+        "kind": "video",
+        "title": "Préliminaires de Paul contre Doumbé",
+        "text": "La page de MVP annonce également la diffusion des préliminaires sur YouTube.",
+        "url": "https://www.mostvaluablepromotions.com/",
+        "sourceName": "Most Valuable Promotions"
+      }
+    ]
   },
   {
     "date": "2026-11-08",
