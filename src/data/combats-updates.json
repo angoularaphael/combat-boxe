@@ -477,25 +477,18 @@
     "boxerA": "Jake Paul",
     "boxerB": "Cédric Doumbé",
     "venue": "Coca-Cola Arena",
-    "time": "19:00 GMT",
-    "channel": "DAZN ou Prime Video",
-    "aboutA": "Most Valuable Promotions annonce le retour de Jake Paul sur le ring le 24 décembre. BBC Sport évoque une fracture de la mâchoire dans son titre consacré au boxeur.",
-    "aboutB": "BBC Sport rapporte que Cédric Doumbé a chargé Jake Paul lors d’un face-à-face tendu à la pesée.",
-    "analysis": "Le combat est annoncé sur huit rounds chez les cruiserweights, à la Coca-Cola Arena de Dubai. Most Valuable Promotions indique un début d’événement à 19 h GMT et propose la diffusion sur DAZN ou Prime Video.\n\nLa pesée a été marquée par une charge de Doumbé sur Paul, selon BBC Sport. Les pages consultées ne détaillent pas les bilans professionnels des deux boxeurs.",
+    "time": "19 h GMT",
+    "channel": "Prime Video ou DAZN",
+    "aboutA": "Jake Paul revient sur le ring le 24 décembre selon Most Valuable Promotions. La BBC rapporte qu’il a évoqué une année difficile après s’être cassé la mâchoire.",
+    "aboutB": "Cédric Doumbé affronte Jake Paul à Dubaï. La BBC décrit une pesée mouvementée au cours de laquelle Doumbé s’est dirigé vers Paul.",
+    "analysis": "Le combat est programmé sur huit rounds en poids cruiserweight. La page de Most Valuable Promotions donne la Coca-Cola Arena, l’horaire de 19 heures GMT et une diffusion sur Prime Video ou DAZN. La BBC signale une pesée chaotique, sans que les éléments consultés précisent davantage les échanges.",
     "prediction": "",
     "sourceUrl": "https://www.mostvaluablepromotions.com/",
     "clips": [
       {
         "kind": "video",
-        "title": "Préliminaires en direct — Paul contre Doumbé",
-        "text": "Most Valuable Promotions annonce une diffusion des préliminaires en direct sur YouTube.",
-        "url": "https://www.mostvaluablepromotions.com/",
-        "sourceName": "Most Valuable Promotions"
-      },
-      {
-        "kind": "video",
-        "title": "Jake Paul contre Cédric Doumbé — informations officielles",
-        "text": "La page officielle de Most Valuable Promotions présente l’événement et ses options de diffusion.",
+        "title": "Jake Paul contre Cédric Doumbé : informations de l’événement",
+        "text": "La page officielle de Most Valuable Promotions donne le lieu, l’horaire et les options de diffusion du combat.",
         "url": "https://www.mostvaluablepromotions.com/",
         "sourceName": "Most Valuable Promotions"
       }
@@ -925,10 +918,19 @@
     "venue": "Coca-Cola Arena",
     "time": "19 h GMT pour la soirée",
     "channel": "Prime Video ou DAZN",
-    "aboutA": "La WBC présente Skye Nicolson comme championne du monde des super-coqs et annonce la défense de son titre.",
-    "aboutB": "Narymane Beenloucif Berche est annoncée comme l’adversaire de Nicolson pour dix rounds. Les pages consultées ne donnent pas d’autres éléments de parcours ou de bilan.",
-    "analysis": "Le combat de dix rounds pour le titre WBC des super-coqs figure sur la carte du 24 décembre à Dubaï. La soirée comprend aussi Paul contre Doumbé, Cameron contre Mayer, Overeem contre Zimmerman et Valle contre Sibrian.\n\nLes informations publiées confirment le statut de championne de Nicolson, mais n’apportent pas de données de bilan ou de style permettant une comparaison plus détaillée.",
+    "aboutA": "Le WBC indique que Skye Nicolson a fait le poids avant sa défense du titre mondial WBC des super-coqs.",
+    "aboutB": "Narymane Beenloucif Berche affronte Nicolson sur dix rounds pour le titre WBC des super-coqs.",
+    "analysis": "La défense du titre de Skye Nicolson est annoncée sur dix rounds. Le WBC confirme que Nicolson et Berche ont passé la pesée à Dubaï, sans publier dans les éléments consultés leurs poids ni leurs bilans.",
     "prediction": "Les pages ne décrivent ni les résultats précédents ni les qualités techniques des deux boxeuses.\n\nLe seul repère sportif explicite étant le statut de championne en titre, Skye Nicolson est pressentie pour conserver sa ceinture.",
-    "sourceUrl": "https://wbcboxing.com/en/news/"
+    "sourceUrl": "https://wbcboxing.com/en/news/",
+    "clips": [
+      {
+        "kind": "video",
+        "title": "Nicolson et Benloucif Berche font le poids",
+        "text": "Le WBC rapporte que Skye Nicolson et Narymane Beenloucif Berche ont passé la pesée à Dubaï avant leur combat pour le titre.",
+        "url": "https://wbcboxing.com/en/news/",
+        "sourceName": "WBC"
+      }
+    ]
   }
 ]
