@@ -477,25 +477,25 @@
     "boxerA": "Jake Paul",
     "boxerB": "Cédric Doumbé",
     "venue": "Coca-Cola Arena",
-    "time": "19 h GMT",
-    "channel": "DAZN et Prime Video",
-    "aboutA": "La BBC rapporte que Jake Paul s’est cassé la mâchoire lors de son combat contre Anthony Joshua. Most Valuable Promotions annonce son combat contre Cédric Doumbé le 24 décembre.",
-    "aboutB": "Cédric Doumbé est annoncé comme l’adversaire de Jake Paul. Les pages consultées ne donnent pas d’informations supplémentaires sur son bilan ou son parcours.",
-    "analysis": "L’affiche est programmée sur huit rounds dans la catégorie des poids lourds-légers à la Coca-Cola Arena de Dubaï. La BBC rapporte que Paul s’est cassé la mâchoire lors de son combat contre Anthony Joshua, sans préciser son état médical actuel.",
+    "time": "19:00 GMT",
+    "channel": "DAZN ou Prime Video",
+    "aboutA": "Most Valuable Promotions annonce le retour de Jake Paul sur le ring le 24 décembre. BBC Sport évoque une fracture de la mâchoire dans son titre consacré au boxeur.",
+    "aboutB": "BBC Sport rapporte que Cédric Doumbé a chargé Jake Paul lors d’un face-à-face tendu à la pesée.",
+    "analysis": "Le combat est annoncé sur huit rounds chez les cruiserweights, à la Coca-Cola Arena de Dubai. Most Valuable Promotions indique un début d’événement à 19 h GMT et propose la diffusion sur DAZN ou Prime Video.\n\nLa pesée a été marquée par une charge de Doumbé sur Paul, selon BBC Sport. Les pages consultées ne détaillent pas les bilans professionnels des deux boxeurs.",
     "prediction": "",
     "sourceUrl": "https://www.mostvaluablepromotions.com/",
     "clips": [
       {
         "kind": "video",
-        "title": "Jake Paul contre Cédric Doumbé : page officielle de l’événement",
-        "text": "Most Valuable Promotions confirme la date, la salle et les diffuseurs du combat.",
+        "title": "Préliminaires en direct — Paul contre Doumbé",
+        "text": "Most Valuable Promotions annonce une diffusion des préliminaires en direct sur YouTube.",
         "url": "https://www.mostvaluablepromotions.com/",
         "sourceName": "Most Valuable Promotions"
       },
       {
         "kind": "video",
-        "title": "Préliminaires de Paul contre Doumbé",
-        "text": "La page de MVP annonce également la diffusion des préliminaires sur YouTube.",
+        "title": "Jake Paul contre Cédric Doumbé — informations officielles",
+        "text": "La page officielle de Most Valuable Promotions présente l’événement et ses options de diffusion.",
         "url": "https://www.mostvaluablepromotions.com/",
         "sourceName": "Most Valuable Promotions"
       }
@@ -662,13 +662,14 @@
     "boxerA": "Chantelle Cameron",
     "boxerB": "Mikaela Mayer",
     "venue": "Coca-Cola Arena",
-    "time": "19 h GMT",
-    "channel": "DAZN et Prime Video",
+    "time": "19:00 GMT (début de l’événement)",
+    "channel": "DAZN ou Prime Video",
     "aboutA": "Bilan indiqué par The Ring : 23 victoires et une défaite. Classée deuxième dans le classement féminin livre pour livre de The Ring.",
     "aboutB": "Les pages consultées la donnent au programme d’un combat de dix rounds pour plusieurs titres mondiaux des super-welters, sans fournir son bilan.",
-    "analysis": "Combat de dix rounds en super-welters. The Ring annonce les titres Ring, WBA, WBO et WBC de la catégorie en jeu.\n\nL’affrontement s’inscrit dans la soirée de Jake Paul contre Cédric Doumbé à Dubai. Les pages consultées ne détaillent pas les styles des deux boxeuses.\n\nLe bilan de Cameron et son classement sont les seuls repères de parcours explicites dans les informations disponibles.",
+    "analysis": "Le programme de la soirée annonce Chantelle Cameron contre Mikaela Mayer sur dix rounds en super-welters. L’événement se tient à la Coca-Cola Arena de Dubai.",
     "prediction": "Les éléments disponibles ne permettent pas de comparer les styles ou les bilans des deux boxeuses.\n\nSur la base du bilan 23-1 et du classement de The Ring, Chantelle Cameron est le choix pressenti.",
-    "sourceUrl": "https://www.ringtv.com/"
+    "sourceUrl": "https://www.canadianboxing.com/schedule.htm",
+    "clips": []
   },
   {
     "date": "2026-11-18",
