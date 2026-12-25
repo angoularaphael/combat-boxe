@@ -80,7 +80,7 @@ function repoPath(url) {
 }
 
 loadEnvFile(ENV_FILE);
-process.env.PORT = process.env.PORT || process.env.BOT_HTTP_PORT || '3000';
+process.env.PORT = process.env.SERVER_PORT || process.env.PORT || process.env.BOT_HTTP_PORT || '3000';
 const branch = process.env.BOT_REPO_BRANCH || 'main';
 
 log(`.env ${fs.existsSync(ENV_FILE) ? 'OK' : 'MANQUANT'}`);
