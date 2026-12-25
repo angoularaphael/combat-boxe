@@ -483,14 +483,14 @@
     "aboutB": "Cédric Doumbé affronte Jake Paul à Dubaï. La BBC décrit une pesée mouvementée au cours de laquelle Doumbé s’est dirigé vers Paul.",
     "analysis": "Le combat est programmé sur huit rounds en poids cruiserweight. La page de Most Valuable Promotions donne la Coca-Cola Arena, l’horaire de 19 heures GMT et une diffusion sur Prime Video ou DAZN. La BBC signale une pesée chaotique, sans que les éléments consultés précisent davantage les échanges.",
     "prediction": "",
-    "sourceUrl": "https://www.mostvaluablepromotions.com/",
+    "sourceUrl": "https://www.bbc.com/sport/boxing",
     "clips": [
       {
         "kind": "video",
-        "title": "Jake Paul contre Cédric Doumbé — page officielle de l’événement",
-        "text": "La page de Most Valuable Promotions répertorie Paul contre Doumbé à la Coca-Cola Arena de Dubaï.",
-        "url": "https://www.mostvaluablepromotions.com/",
-        "sourceName": "Most Valuable Promotions"
+        "title": "Paul pushes Doumbe in lively weigh-in",
+        "text": "La BBC montre Jake Paul pousser Cédric Doumbé lors d’une pesée animée.",
+        "url": "https://www.bbc.com/sport/boxing",
+        "sourceName": "BBC Sport"
       }
     ]
   },
@@ -870,7 +870,16 @@
     "aboutB": "",
     "analysis": "Le combat est annoncé pour le titre WBA Super des super-plumes, sur douze rounds, à Belfast.\n\nLe programme de la soirée comprend aussi Crocker-Cooper, Olaniyan-Streltsov, Cairns-Blenkiron et Turner-McKenna.\n\nLes sources disponibles confirment la diffusion sur DAZN et la couverture sur BBC Radio 5 Live, sans préciser l’heure de début.",
     "prediction": "",
-    "sourceUrl": "https://www.canadianboxing.com/schedule.htm"
+    "sourceUrl": "https://www.bbc.com/sport/boxing",
+    "clips": [
+      {
+        "kind": "video",
+        "title": "Cacace beats Ball to retain world title",
+        "text": "La BBC revient en vidéo sur la victoire d’Anthony Cacace face à Nick Ball.",
+        "url": "https://www.bbc.com/sport/boxing",
+        "sourceName": "BBC Sport"
+      }
+    ]
   },
   {
     "date": "2026-12-20",
