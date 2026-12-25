@@ -1570,5 +1570,27 @@
     "artist": "boxingcenter.fr",
     "pageUrl": "https://boxingcenter.fr/",
     "aliases": []
+  },
+  {
+    "name": "Arslanbek Makhmudov",
+    "slug": "arslanbek-makhmudov",
+    "path": "/img/boxers/arslanbek-makhmudov.jpg",
+    "license": "editorial",
+    "artist": "eottm.com",
+    "pageUrl": "https://eottm.com/fighter/arslanbek-makhmudov/",
+    "aliases": [
+      "Makhmudov"
+    ]
+  },
+  {
+    "name": "Melinda Watpool",
+    "slug": "melinda-watpool",
+    "path": "/img/boxers/melinda-watpool.jpg",
+    "license": "editorial",
+    "artist": "mostvaluablepromotions.com",
+    "pageUrl": "https://www.mostvaluablepromotions.com/athlete/melinda-watpool/",
+    "aliases": [
+      "Watpool"
+    ]
   }
 ]
