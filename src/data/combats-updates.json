@@ -487,8 +487,8 @@
     "clips": [
       {
         "kind": "video",
-        "title": "Jake Paul contre Cédric Doumbé : informations de l’événement",
-        "text": "La page officielle de Most Valuable Promotions donne le lieu, l’horaire et les options de diffusion du combat.",
+        "title": "Jake Paul contre Cédric Doumbé — page officielle de l’événement",
+        "text": "La page de Most Valuable Promotions répertorie Paul contre Doumbé à la Coca-Cola Arena de Dubaï.",
         "url": "https://www.mostvaluablepromotions.com/",
         "sourceName": "Most Valuable Promotions"
       }
@@ -896,7 +896,16 @@
     "aboutB": "",
     "analysis": "Le programme du 24 décembre à Dubai comprend Overeem contre Zimmerman en six rounds chez les poids lourds.\n\nLe combat est inscrit sur la même carte que Paul-Doumbé. Les informations consultées ne donnent pas de bilan ni de détails de parcours pour les deux boxeurs.\n\nAucun élément ne permet de développer une comparaison sportive ou de formuler un pronostic documenté.",
     "prediction": "",
-    "sourceUrl": "https://www.canadianboxing.com/schedule.htm"
+    "sourceUrl": "https://www.mostvaluablepromotions.com/",
+    "clips": [
+      {
+        "kind": "video",
+        "title": "Alistair Overeem contre Errol Zimmerman — carte de Dubaï",
+        "text": "Most Valuable Promotions indique qu’Errol Zimmerman a remplacé Jimi Manuwa face à Alistair Overeem sur la carte de Dubaï.",
+        "url": "https://www.mostvaluablepromotions.com/",
+        "sourceName": "Most Valuable Promotions"
+      }
+    ]
   },
   {
     "date": "2026-12-24",
