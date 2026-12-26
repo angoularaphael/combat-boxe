@@ -837,14 +837,23 @@
     "date": "2027-02-05",
     "boxerA": "Oshae Jones",
     "boxerB": "Femke Hermans",
-    "venue": "AVA Amphitheater at Casino Del Sol",
+    "venue": "AVA Amphitheater at Casino Del Sol, Tucson",
     "time": "",
     "channel": "ESPN",
     "aboutA": "Présentée par MVP comme une médaillée olympique américaine.",
     "aboutB": "",
-    "analysis": "La confrontation est annoncée comme une revanche d’unification mondiale et doit être le combat principal de MVPW-08, le 5 février 2027 à Tucson.\n\nL’annonce confirme l’AVA Amphitheater du Casino Del Sol comme salle et ESPN comme diffuseur. Aucun horaire n’est précisé.\n\nLe communiqué ne détaille ni les bilans des deux boxeuses, ni l’issue de leur premier combat, ni les titres concernés. L’analyse sportive reste donc limitée aux éléments annoncés.",
+    "analysis": "Most Valuable Promotions annonce une revanche d'unification mondiale entre Oshae Jones et Femke Hermans, en tête d'affiche de MVPW-08 le 5 février à Tucson.",
     "prediction": "",
-    "sourceUrl": "https://www.mostvaluablepromotions.com/"
+    "sourceUrl": "https://www.mostvaluablepromotions.com/",
+    "clips": [
+      {
+        "kind": "video",
+        "title": "MVPW-08 : Oshae Jones contre Femke Hermans",
+        "text": "La page officielle de MVP présente la revanche d'unification prévue à Tucson le 5 février.",
+        "url": "https://www.mostvaluablepromotions.com/",
+        "sourceName": "Most Valuable Promotions"
+      }
+    ]
   },
   {
     "date": "2026-12-19",
@@ -948,6 +957,28 @@
         "text": "Le WBC rapporte que Skye Nicolson et Narymane Beenloucif Berche ont passé la pesée à Dubaï avant leur combat pour le titre.",
         "url": "https://wbcboxing.com/en/news/",
         "sourceName": "WBC"
+      }
+    ]
+  },
+  {
+    "date": "2027-02-06",
+    "boxerA": "Moses Itauma",
+    "boxerB": "Arslanbek Makhmudov",
+    "venue": "The O2 Arena, Londres",
+    "time": "18 h 30",
+    "channel": "DAZN",
+    "aboutA": "",
+    "aboutB": "",
+    "analysis": "La page de Queensberry confirme le retour de Moses Itauma en tête d'affiche le 6 février. Le programme de la soirée à l'O2 comprend également Sheeraz contre Thompson et Smith contre Carroll.",
+    "prediction": "",
+    "sourceUrl": "https://queensberry.co.uk/blogs/queensberry-promotions-blog",
+    "clips": [
+      {
+        "kind": "video",
+        "title": "Moses Itauma de retour en tête d'affiche",
+        "text": "La page officielle de Queensberry annonce le retour de Moses Itauma contre Arslanbek Makhmudov le 6 février.",
+        "url": "https://queensberry.co.uk/blogs/queensberry-promotions-blog",
+        "sourceName": "Queensberry Promotions"
       }
     ]
   }
