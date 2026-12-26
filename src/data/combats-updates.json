@@ -964,10 +964,10 @@
     "date": "2027-02-06",
     "boxerA": "Moses Itauma",
     "boxerB": "Arslanbek Makhmudov",
-    "venue": "The O2 Arena, Londres",
-    "time": "18 h 30",
-    "channel": "DAZN",
-    "aboutA": "",
+    "venue": "The O2 Arena",
+    "time": "18:30",
+    "channel": "DAZN et DAZN Global",
+    "aboutA": "Queensberry annonce le retour de Moses Itauma en tête d’affiche le 6 février.",
     "aboutB": "",
     "analysis": "La page de Queensberry confirme le retour de Moses Itauma en tête d'affiche le 6 février. Le programme de la soirée à l'O2 comprend également Sheeraz contre Thompson et Smith contre Carroll.",
     "prediction": "",
@@ -975,10 +975,32 @@
     "clips": [
       {
         "kind": "video",
-        "title": "Moses Itauma de retour en tête d'affiche",
-        "text": "La page officielle de Queensberry annonce le retour de Moses Itauma contre Arslanbek Makhmudov le 6 février.",
+        "title": "Annonce du retour de Moses Itauma",
+        "text": "Queensberry annonce Moses Itauma en tête d’affiche de son gala du 6 février.",
         "url": "https://queensberry.co.uk/blogs/queensberry-promotions-blog",
         "sourceName": "Queensberry Promotions"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-30",
+    "boxerA": "Daniel Dubois",
+    "boxerB": "Joseph Parker",
+    "venue": "Co-op Live Arena",
+    "time": "",
+    "channel": "DAZN PPV et DAZN PPV UK",
+    "aboutA": "Queensberry présente Daniel Dubois comme champion du monde WBO des poids lourds, appelé à effectuer la deuxième défense de son titre.",
+    "aboutB": "",
+    "analysis": "",
+    "prediction": "",
+    "sourceUrl": "https://queensberry.co.uk/blogs/queensberry-promotions-blog",
+    "clips": [
+      {
+        "kind": "video",
+        "title": "Daniel Dubois et Joseph Parker face-à-face avant leur combat",
+        "text": "The Ring présente un face-à-face entre Daniel Dubois et Joseph Parker avant leur combat pour le titre WBO.",
+        "url": "https://www.ringtv.com/",
+        "sourceName": "The Ring"
       }
     ]
   }
